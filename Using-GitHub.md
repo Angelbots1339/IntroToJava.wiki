@@ -17,11 +17,11 @@ You will have to refresh the page a few times while it's creating your repo in t
 
 ![GitHub classroom showing that a student's repo is ready to go](https://raw.githubusercontent.com/Angelbots1339/IntroToJava/main/images/GitHub/assignment-ready-to-go.png)
 
-You can click on the repo link now. It is the url that looks like https://github.com/Angelbots1339/i2j-assignment-01-jnesselr in the link above. Yours will have your username in it as well instead of `jnesselr`.
+You can click on the repo link now. It is the url that looks like https://github.com/Angelbots1339/i2j-assignment-01-jnesselr in the link above. Yours will have your username in it as well instead of `jnesselr`. You also won't have access to my repo and no one but myself and the other teachers for this classroom will be able to see any code you write.
 
 ## Looking at your repo
 ### Repo top menu bar
-![The top menu bar of a GitHub repo showing Code, Issues, Pull Requests, Actions, Projects, Wiki, Security, Insights, and Settings](https://raw.githubusercontent.com/Angelbots1339/IntroToJava/main/images/GitHub/repo-top-menu-bar.png)
+![The top menu bar of a GitHub repo showing Code, Issues, Pull Requests, Actions, Projects, Security, Insights, and Settings](https://raw.githubusercontent.com/Angelbots1339/IntroToJava/main/images/GitHub/repo-top-menu-bar.png)
 
 This is the top menu bar for GitHub repos. Depending on your permissions or how the repo is setup, different things will show here. In your case, for example, you may not see the `Settings` tab.
 
@@ -30,8 +30,7 @@ I'll outline the ones in this image and how they're used:
 * Issues - Often times with development, you will find a problem in your program where it doesn't work as expected. The issue may be too difficult or not important enough to fix immediately, so it needs to be written down. That's what the Issues tab is for. We will not use it until later in this class, if at all.
 * Pull requests - A "Pull request" is how you contribute code back to a repository. See below for more info
 * Actions - An "Action" is something that runs, usually automatically, when a change happens in the repo. When you change and commit code, there is an "Autograding" action that makes sure you did everything correctly.
-# Projects - 
-# Wiki -
-# Security -
-* Insights -
-* Settings -
+# Projects - Projects are a way to organize things. Think of them as a Trello board. We won't be using those in this class.
+# Security - GitHub likes making sure everything is secure with the application. If you posted some super secret key, GitHub may alert you about it here. We won't need to use this in this class.
+* Insights - Feel free to check this out. This is a lot of info about your repo, how it's used, etc. It'll be pretty empty for you.
+* Settings - You won't see this. This is how you control settings for your repo, give people access to it, etc. At the end of the class, I will transfer these repos to you and then you'll have access to this.
