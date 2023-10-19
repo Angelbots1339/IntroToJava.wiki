@@ -30,7 +30,7 @@ I'll outline the ones in this image and how they're used:
 * Issues - Often times with development, you will find a problem in your program where it doesn't work as expected. The issue may be too difficult or not important enough to fix immediately, so it needs to be written down. That's what the Issues tab is for. We will not use it until later in this class, if at all.
 * Pull requests - A "Pull request" is how you contribute code back to a repository. See below for more info
 * Actions - An "Action" is something that runs, usually automatically, when a change happens in the repo. When you change and commit code, there is an "Autograding" action that makes sure you did everything correctly.
-# Projects - Projects are a way to organize things. Think of them as a Trello board. We won't be using those in this class.
-# Security - GitHub likes making sure everything is secure with the application. If you posted some super secret key, GitHub may alert you about it here. We won't need to use this in this class.
+* Projects - Projects are a way to organize things. Think of them as a Trello board. We won't be using those in this class.
+* Security - GitHub likes making sure everything is secure with the application. If you posted some super secret key, GitHub may alert you about it here. We won't need to use this in this class.
 * Insights - Feel free to check this out. This is a lot of info about your repo, how it's used, etc. It'll be pretty empty for you.
 * Settings - You won't see this. This is how you control settings for your repo, give people access to it, etc. At the end of the class, I will transfer these repos to you and then you'll have access to this.
